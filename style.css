@@ -1,0 +1,109 @@
+[data-tab-content] {
+    display: none; 
+}
+.active[data-tab-content] {
+    display: block;
+}
+
+body {
+    padding: 0;
+    margin: 0;
+    background-color: #b2ebf2;
+}
+
+.tabs button {
+    background-color: #0288d1; 
+    color: #ffffff;           
+    border: none;           
+    padding: 10px 20px;      
+    cursor: pointer;           
+    border-radius: 5px;       
+    font-size: 1rem;          
+    transition: background-color 0.3s; 
+}
+
+.tabs button:hover {
+    background-color: #01579b; 
+}
+
+.tabs {
+    display: flex;
+    justify-content: space-around;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    border-bottom: 1px solid black;
+}
+
+.tab {
+    cursor: pointer;
+    padding: 10px;
+}
+
+.tab.active {
+    background-color: darkgray;
+}
+
+.tab:hover {
+    background-color: darkgray;
+}
+
+.tabs button {
+    font-size: 1rem;
+    padding: 10px 20px;
+}
+
+.tab-content {
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.hero-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.hero-text {
+    flex: 1;
+    text-align: left;
+    line-height: 1.5;
+    font-size: 1.5rem;
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.hero-text p {
+    font-size: 1.5rem;
+}
+
+.hero-image {
+    flex: 1;
+    max-width: 400px;
+}
+
+.hero-image img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+#about-section .about-container,
+#contact .contact-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    gap: 10px;
+    font-size: 1.5rem;
+    line-height: 1.5;
+}
+
+#about-section .about-container h2,
+#contact .contact-container h2 {
+    font-size: 2rem; 
+    margin-bottom: 1rem;
+}
